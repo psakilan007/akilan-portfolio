@@ -61,13 +61,13 @@ function App() {
         </div>
 
         <a
-          className="nav-resume"
-          href="/Akilan_Resume.pdf"
-          target="_blank"
-          rel="noreferrer"
-        >
-          Resume ↗
-        </a>
+  className="nav-resume"
+  href="/Akilan-Resume.pdf"
+  target="_blank"
+  rel="noreferrer"
+>
+  Resume ↗
+</a>
       </nav>
 
       {/* Hero */}
